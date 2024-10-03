@@ -26,7 +26,7 @@ socialising.
 
 ## Version History
 
-See the separate [Version History](https://github.com/backstage-technical-services/hub/wiki/Version-History) document.
+See the separate [Version History](https://github.com/backstage-technical-services/hub/wiki/Website-Version-History) document.
 
 ## Contributing
 
