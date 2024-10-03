@@ -16,4 +16,4 @@ theme.
 
 ## Colours
 
-![Label Colours](https://github.com/backstage-technical-services/hub/blob/06a7e5fcf9f1a99ea29e05b41848b8d97270bd87/Label%20Colours.png)
+![Label Colours](https://github.com/backstage-technical-services/hub/blob/main/label-colours.png)
