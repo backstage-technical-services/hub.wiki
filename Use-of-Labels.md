@@ -2,8 +2,6 @@ It's easy to get lost in the sea of tickets in GitHub so using labels well is vi
 help organise our labels; pefixes indicate labels that relate to the same topic and colours group labels by a broad
 theme.
 
-Labels should only be applied to tickets, and not pull requests.
-
 ## Prefixes
 
 * `needs/` is used to indicate what a ticket needs before it can be considered ready to work on (eg, UI design, copy,
