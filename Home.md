@@ -5,8 +5,8 @@ site's repository and into a central area.
 
 **Useful Links**
 
-* [Create Issue][contributing-issues]
-* [How we use labels][label-usage]
+* [Create Issue](https://github.com/backstage-technical-services/hub/wiki/Contribution-Guide#i-want-to-report-issues)
+* [How we use labels](https://github.com/backstage-technical-services/hub/wiki/Use-of-Labels)
 
 ## About the society
 
@@ -26,13 +26,8 @@ socialising.
 
 ## Version History
 
-See the separate [Version History][version-history] document.
+See the separate [Version History](https://github.com/backstage-technical-services/hub/wiki/Version-History) document.
 
 ## Contributing
 
-See the separate [Contribution Guide][contribution-guide].
-
-[version-history]: https://github.com/backstage-technical-services/hub/wiki/Version-History
-[contribution-guide]: ./Contributing.md
-[contributing-issues]: ./docs/contributing/Reporting%20Issues.md
-[label-usage]: https://github.com/backstage-technical-services/hub/wiki/Use-of-Labels
+See the separate [Contribution Guide](https://github.com/backstage-technical-services/hub/wiki/Contribution-Guide).
