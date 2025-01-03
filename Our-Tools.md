@@ -55,12 +55,6 @@ See [this document][label-usage] on how we use labels to categorise and group is
 
 We sometimes use milestones to group issues that we want to release together, and track the progress of upcoming releases. Only issues should ever be assigned to milestones, to avoid duplicating information on the milestone.
 
-## Bugsnag
-
-Bugsnag is a tool that we use to report any errors in production to Discord; this provides valuable additional detail
-around the error (eg, any database queries, internal logs, the stacktrace, etc) that makes identifying the cause much
-easier.
-
 ## One-Time Secret
 
 [One-Time Secret][onetimesecret] is used to share sensitive information, such as environment files. This tools gives you a link that can only be used once for you to give to the recipient. For additional security, you can also set a timeout on the link and provide a passphrase to ensure the person using the link is the intended recipient.
