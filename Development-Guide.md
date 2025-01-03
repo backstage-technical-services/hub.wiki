@@ -60,7 +60,7 @@ To get started, simply follow the relevant readme:
 
 - [v4 Website](https://github.com/backstage-technical-services/website/blob/main/readme.md#installing)
 - [Asset Database](https://github.com/backstage-technical-services/asset-database/blob/main/README.md)
-- [terraform](https://github.com/backstage-technical-services/terraform/blob/main/README.md#-getting-started)
+- [Terraform](https://github.com/backstage-technical-services/terraform/blob/main/README.md#-getting-started)
 
 ## Questions or need help?
 
