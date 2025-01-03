@@ -26,7 +26,7 @@ The channels that only those in the web dev team can access:
 
 - `website-general`: This is for any general internal conversation that doesn't have a dedicated channel
 - `github-notifications`: This is where we receive notifications about changes to GitHub (eg, new issues, new Pull Requests, etc)
-- `bugsnag`: This is where BugSnag reports errors that occur in production
+- `website-alerts`: This is where we get alerts from our monitoring platform (eg, unhandled errors)
 - `website-hosting`: This is where we talk about the hosting provider
 
 We also have a voice channel (`webdev`) for any meetings.
