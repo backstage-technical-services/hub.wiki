@@ -27,11 +27,12 @@ If you want to learn more, Docker's has some very good documentation:
 
 ### IDEs
 
-At the heart of good development is a good IDE (Integrated Development Environment). There is but the recommended IDEs are [IntelliJ IDEA](https://www.jetbrains.com/idea/download) and [Webstorm](https://www.jetbrains.com/webstorm/download) by JetBrains. Students are able to get their entire suite for free if you provide proof of registration.
+At the heart of good development is a good IDE (Integrated Development Environment). There are many options but the ones we recommend are:
 
-An alternative for developing the SPA with is Microsoft's [VS Code](https://code.visualstudio.com/download).
+- [IntelliJ IDEA](https://www.jetbrains.com/idea/download) and [Webstorm](https://www.jetbrains.com/webstorm/download) by JetBrains. Students are able to get their entire suite for free if you provide proof of registration.
+- [Visual Studio Code](https://code.visualstudio.com/download).
 
-It's also recommended that you install a database management tool, to help with any testing and to back-up or restore data. Fortunately, JetBrains also make an IDE for this - [DataGrip](https://www.jetbrains.com/datagrip/download).
+It's also recommended that you install a database management tool, to help with any testing and to back-up or restore data. If you're using a Jetbrains IDE you can either use the built-in database window or install [DataGrip](https://www.jetbrains.com/datagrip/download).
 
 ### SSH Key
 
@@ -55,9 +56,11 @@ You can follow [this guide](https://docs.github.com/en/github/authenticating-to-
 
 ## Getting started
 
-To get started, simply follow the readme of the website:
+To get started, simply follow the relevant readme:
 
 - [v4 Website](https://github.com/backstage-technical-services/website/blob/main/readme.md#installing)
+- [Asset Database](https://github.com/backstage-technical-services/asset-database/blob/main/README.md)
+- [terraform](https://github.com/backstage-technical-services/terraform/blob/main/README.md#-getting-started)
 
 ## Questions or need help?
 
