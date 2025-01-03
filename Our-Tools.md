@@ -70,7 +70,7 @@ We use [Google Drive][gdrive] for general admin, planning and storing documents,
 [github-ssh]: https://help.github.com/en/enterprise/2.17/user/github/authenticating-to-github/connecting-to-github-with-ssh
 [github-sign]: https://help.github.com/en/github/authenticating-to-github/signing-commits
 [label-usage]: https://github.com/backstage-technical-services/hub/wiki/Use-of-Labels
-[contributing-issues]: [./contributing/Reporting%20Issues.md](https://github.com/backstage-technical-services/hub/wiki/Contribution-Guide#i-want-to-report-issues)
-[contributing-developing]: [./contributing/Developing.md](https://github.com/backstage-technical-services/hub/wiki/Contribution-Guide#i-want-to-get-involved-in-development)
+[contributing-issues]: https://github.com/backstage-technical-services/hub/wiki/Contribution-Guide#i-want-to-report-issues
+[contributing-developing]: https://github.com/backstage-technical-services/hub/wiki/Contribution-Guide#i-want-to-get-involved-in-development
 [onetimesecret]: https://onetimesecret.com
 [gdrive]: https://drive.google.com/drive/folders/1YejLL2mTgzXfKU96bambQ6f3N1pLz9MQ
