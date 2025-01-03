@@ -1,8 +1,6 @@
-This document outlines the general guidelines for getting involved with any and all aspects of the website.
+This document outlines the general guidelines for getting involved with any of the projects in the GitHub organisation.
 
-In order to prevent this document from being daunting, it is broken up into several separate documents that focus on a particular area of involvement. You do not need to read all of these documents to be involved, just the ones relevant to your level of involvement.
-
-By contributing to this project in any way (from reporting issues to actual development) you are agreeing to abide by the relevant guidelines, rules and limitations outlined in these documents.
+By contributing to a project in any way (from reporting issues to actual development) you are agreeing to abide by the relevant guidelines, rules and limitations outlined in these documents.
 
 If you have any questions, or want to clarify anything, please just get in contact with any [existing team member](https://github.com/orgs/backstage-technical-services/people) or drop us a message on Discord (ask the Secretary if you don't have access).
 
@@ -11,7 +9,7 @@ If you have any questions, or want to clarify anything, please just get in conta
 
 ## Who can contribute?
 
-Any interested Backstage member or associate is encouraged to help with the maintenance of the site, and development of new features. Absolutely no experience in design or programming is necessary as we all love showing off by teaching people new skills. Of course, we also welcome anyone with lots of experience!
+Any interested Backstage member or associate is encouraged to help with the maintenance and development of new features. Absolutely no experience in design or programming is necessary as we all love showing off by teaching people new skills. Of course, we also welcome anyone with lots of experience!
 
 There's no required level of involvement - you can be involved as little or as much as you want.
 
@@ -43,13 +41,13 @@ All of our tickets are held in [The Hub](https://github.com/backstage-technical-
 > [!NOTE]
 > We use templates to ensure that the correct information is captured, but we can't think of everything. If none of these templates are correct, please contact us on [Discord](https://github.com/backstage-technical-services/hub/wiki/Our-Tools#discord) or let the [Secretary](mailto:sec@bts-crew.com) know.
 
-Once you have selected the type of ticket you want to raise, you'll be greeted with a template. Please ensure you fill this in to the best of your abilities, and provide as much information as you can. We do have a [triage process](https://github.com/backstage-technical-services/hub/wiki/Development-Workflow#ticket-lifecycle) to capture any missing information, but it's much better if we don't have to!
+Once you have selected the type of ticket you want to raise, you'll be greeted with a template. Please ensure you fill this in to the best of your abilities, and provide as much information as you can - the more information you can provide the easier it will be for someone to take a look.
 
 If you have filled in all the required ticket detail, simply press "Submit new issue". The template will ensure that it is labelled correctly, and we will receive a notification in Discord.
 
 #### Marking tickets as stale
 
-Tickets are considered stale when they haven't had any activity (eg, comments, commits, label updates, etc) in the past 90 days. When this point is reached a bot will add a `stale` label to the issue. If you wish to keep this ticket open, please contact us on Slack or contact the Secretary and we can discuss prioritisation.
+Tickets are considered stale when they haven't had any activity (eg, comments, commits, label updates, etc) in the past 90 days. When this point is reached a bot will add a `stale` label to the issue. If you wish to keep this ticket open, please contact us in Discord or contact the Secretary and we can discuss prioritisation.
 
 > [!TIP]
 > If the ticket should remain open but development on it can't happen for a while we can add a `keep-open` label to prevent the bot from automatically closing the ticket. Please don't add this label yourself.
@@ -62,7 +60,7 @@ You are welcome to re-open it if you feel this ticket should not have been close
 
 ### I want to make small changes (eg, wording)
 
-Although not recommend, it is possible to make small, simple changes without doing anything on your local machine. This is really only for small wording/spelling changes, and any requests to change logic with this method will be rejected as they won't have been tested.
+Although not recommend, it is possible to make small, simple changes without doing anything on your local machine. This is really only for small wording/spelling changes, and you won't be able to follow this process for private repositories.
 
 * **Create a fork of the repository**
 
