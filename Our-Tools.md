@@ -10,7 +10,7 @@ We don't want anyone to be left out so all discussions must happen here, no matt
 
 Discord is also the place where you can request access to any of the other tools listed in this document.
 
-Discord is open to everyone; you can get access by [asking the Secretary][secretary].
+Discord is open to everyone; you can get access by [asking the Secretary](mailto:sec@bts-crew.com?subject=Discord%20access).
 
 ### Channels
 
@@ -41,19 +41,16 @@ If you are unfamiliar with git, GitHub have a [handbook][git-handbook] on basic 
 
 [GitHub][github] houses all our source code and [issue tracker][github-issues], which is where people can report bugs and request features.
 
-Some of our repositories also make use of GitHub Actions to run our CI/CD workflows, which are used to automate the build and deployment of that software.
+Most of our repositories also make use of GitHub Actions to run our CI/CD workflows, which are used to automate the build and deployment of that software.
 
-Anyone with a [GitHub account][github-register] is able to create issues, and members can request access to the [GitHub organisation][github-team] if they wish to work on the website. See [Reporting Issues][contributing-issues] and [Developing][contributing-developing] respectively.
+Anyone with a [GitHub account][github-register] is able to create issues and fork public repositories (for small changes). Any society member can join the [GitHub organisation][github-team] by asking in Discord; this will give you access to private repositories, as well as write access without needing to create a fork. See [Reporting Issues][contributing-issues] and [Developing][contributing-developing] respectively.
 
-If you want to develop on the site, make sure you have [set up an SSH key][github-ssh] and [sign your commits][github-sign].
+> [!TIP]
+> If you want to develop on the site, make sure you have [set up an SSH key][github-ssh] and [sign your commits][github-sign].
 
 ### Use of labels
 
 See [this document][label-usage] on how we use labels to categorise and group issues.
-
-### Milestones
-
-We sometimes use milestones to group issues that we want to release together, and track the progress of upcoming releases. Only issues should ever be assigned to milestones, to avoid duplicating information on the milestone.
 
 ## One-Time Secret
 
@@ -65,7 +62,6 @@ You do not need an account to use this tool.
 
 We use [Google Drive][gdrive] for general admin, planning and storing documents, such as logos for the website. Anyone in the team can ask for access to the folder, and it is available to all committee members.
 
-[secretary]: mailto:sec@bts-crew.com?subject=Slack%20access
 [git-handbook]: https://guides.github.com/introduction/git-handbook/
 [github]: https://github.com/backstage-technical-services
 [github-register]: https://github.com/join
@@ -74,9 +70,7 @@ We use [Google Drive][gdrive] for general admin, planning and storing documents,
 [github-ssh]: https://help.github.com/en/enterprise/2.17/user/github/authenticating-to-github/connecting-to-github-with-ssh
 [github-sign]: https://help.github.com/en/github/authenticating-to-github/signing-commits
 [label-usage]: https://github.com/backstage-technical-services/hub/wiki/Use-of-Labels
-[sonarcloud]: https://sonarcloud.io/projects
-[contributing-issues]: ./contributing/Reporting%20Issues.md
-[contributing-developing]: ./contributing/Developing.md
-[contributing-workflow]: ./contributing/Development%20Workflow.md
+[contributing-issues]: [./contributing/Reporting%20Issues.md](https://github.com/backstage-technical-services/hub/wiki/Contribution-Guide#i-want-to-report-issues)
+[contributing-developing]: [./contributing/Developing.md](https://github.com/backstage-technical-services/hub/wiki/Contribution-Guide#i-want-to-get-involved-in-development)
 [onetimesecret]: https://onetimesecret.com
 [gdrive]: https://drive.google.com/drive/folders/1YejLL2mTgzXfKU96bambQ6f3N1pLz9MQ
