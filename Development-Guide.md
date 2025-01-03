@@ -8,7 +8,7 @@ Before you start developing, please make sure you have the following set up on y
 > [!CAUTION]
 > While it is possible to use all of these tools and work on the website on Windows, it is strongly recommended that you use a Linux VM or the Windows Subsystem for Linux in order to take advantage of the tooling we use to simplify some processes.
 
-### Docker and Docker Compose
+## Docker and Docker Compose
 
 In order to run any auxiliary services (eg, the SMTP server and database) you will need to have [Docker installed](https://docs.docker.com/install), as well as [Docker Compose](https://docs.docker.com/compose/install).
 
@@ -25,7 +25,7 @@ If you want to learn more, Docker's has some very good documentation:
 - [Docker Compose CLI](https://docs.docker.com/compose/reference)
 - [Docker Compose Files](https://docs.docker.com/compose/compose-file)
 
-### IDEs
+## IDEs
 
 At the heart of good development is a good IDE (Integrated Development Environment). There are many options but the ones we recommend are:
 
@@ -34,11 +34,11 @@ At the heart of good development is a good IDE (Integrated Development Environme
 
 It's also recommended that you install a database management tool, to help with any testing and to back-up or restore data. If you're using a Jetbrains IDE you can either use the built-in database window or install [DataGrip](https://www.jetbrains.com/datagrip/download).
 
-### SSH Key
+## SSH Key
 
 You can follow [this guide](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) to create an SSH key if you do not already have one, and [this guide](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account) to add it to your GitHub account.
 
-### GPG Key
+## GPG Key
 
 - Follow [this guide](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-gpg-key) to create a new GPG key. Make sure it is RSA 4096.
 - Follow [this guide](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-gpg-key-to-your-github-account) to add it to GitHub
