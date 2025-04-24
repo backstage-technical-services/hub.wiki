@@ -5,8 +5,7 @@
 
 Before you start developing, please make sure you have the following set up on your computer.
 
-> [!CAUTION]
-> While it is possible to use all of these tools and work on the website on Windows, it is strongly recommended that you use a Linux VM or the Windows Subsystem for Linux in order to take advantage of the tooling we use to simplify some processes.
+While it is possible to use all of these tools and work on the website on Windows, it is strongly recommended that you use a Linux VM or the Windows Subsystem for Linux in order to take advantage of the tooling we use to simplify some processes.
 
 ## Docker and Docker Compose
 
