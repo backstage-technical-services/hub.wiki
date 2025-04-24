@@ -9,7 +9,7 @@ While it is possible to use all of these tools and work on the website on Window
 
 ## Docker and Docker Compose
 
-In order to run any auxiliary services (eg, the SMTP server and database) you will need to have [Docker installed](https://docs.docker.com/install), as well as [Docker Compose](https://docs.docker.com/compose/install).
+You will need to have [Docker](https://docs.docker.com/install) and [Docker Compose](https://docs.docker.com/compose/install) installed in order to run anything.
 
 It's recommended you are familiar with the following:
 
@@ -18,7 +18,7 @@ It's recommended you are familiar with the following:
 - [Executing commands in containers](https://docs.docker.com/engine/reference/commandline/container_exec)
 - [Docker compose](https://docs.docker.com/compose)
 
-If you want to learn more, Docker's has some very good documentation:
+If you want to learn more, Docker has some very good documentation:
 
 - [Docker](https://docs.docker.com/engine/reference/commandline/cli)
 - [Docker Compose CLI](https://docs.docker.com/compose/reference)
